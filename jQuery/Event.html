@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <title>Event</title>
+
+    <style>
+        * {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <p><input type="button" id="btn" name="btn" value="button"></p>
+    <p>Enter Your name: </p><input type="text">
+    <p>Keypress: <span>0</span></p>
+    <p><input type="button" id="btn1" name="btn" value="button"></p>
+
+
+
+    <script>
+        $(document).ready(function () {
+            $("p").click(function () {
+                alert("button clicked")
+            });
+            i = 0;
+            $("input").keypress(function () {
+                $("span").text(i += 1);
+            });
+            $(window).dblclick(function () {
+                alert("Double Clicked on window");
+            });
+
+            $("#btn1").hover(function (){
+                $(this).css({
+                    "background-color":"red",
+                    "height":"40px"
+                });
+            },function(){
+                $(this).css({
+                    "background-color":"white",
+                    "height":"20px"
+
+                })
+            });
+
+        });
+    </script>
+</body>
+
+</html>
