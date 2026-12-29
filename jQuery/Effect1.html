@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Effect of jQuery</title>
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        div{
+            height: 50px;
+            width: 50px;
+            background-color: rgb(235, 145, 10);
+        }
+    </style>
+</head>
+<body>
+    <p>Hide and show effect</p>
+    <p id="p1">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Delectus, tempora.</p>
+    <button id="hide-btn">hide</button>
+    <button id="show-btn">show</button>
+    <button id="toggle-btn">Toggle</button>
+
+    <hr>
+
+    <p>Fade Effect</p>
+    <div id="fade"></div>
+    <br>
+    <button id="fadeIn-btn">fadein</button>
+    <button id="fadeOut-btn">fadeout</button>
+    <button id="fade-toggle-btn">fade Toggle</button>
+    <button id="fadeto-btn">fadeTo</button>
+
+
+    <script>
+        $(document).ready(function(){
+            $("#hide-btn").click(function(){
+                $("#p1").hide(6000);
+            });
+            
+            $("#show-btn").click(function(){
+                $("#p1").show(6000);
+            });
+            
+            $("#toggle-btn").click(function(){
+                $("#p1").toggle(2000);
+            });
+
+            // fade 
+
+            $("#fadeIn-btn").click(function(){
+                $("#fade").fadeIn("slow");
+            });
+            
+            $("#fadeOut-btn").click(function(){
+                $("#fade").fadeOut("slow");
+            });
+
+            $("#fade-toggle-btn").click(function(){
+                $("#fade").fadeToggle("slow");
+            });
+
+            $("#fadeto-btn").click(function(){
+                $("#fade").fadeTo("slow", 0.15);
+            
+            });
+        });
+    </script>
+</body>
+</html>
